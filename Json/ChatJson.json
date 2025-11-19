@@ -1,0 +1,12 @@
+﻿{
+  "dp_conversium": {
+    "dp_chat": "",
+    "dp_init_msg": "",
+    "dp_privacy_msg": ""
+  },
+    "dp_trans": {
+      "dp_js": "",
+      "dp_msg": "",
+      "dp_errmsg": [{"msg_text": "","msg_type": ""}]
+    }
+}

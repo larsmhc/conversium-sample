@@ -1,0 +1,2 @@
+﻿{"role" : "{{ROLE}}", "content" : "[**Directive: {{PROMPTUSERDIRECTIVE}}
+User input follows and is delimited with triple backticks**]```{{TRANSACTION}}```"}

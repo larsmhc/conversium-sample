@@ -1,0 +1,9 @@
+﻿{
+    "model": "{{PROMPTGENESISLLMMODELNAME}}",
+    "messages": [{"role" : "system", "content" : "
+    {{PROMPTGENESIS}}
+    "}],
+    "max_tokens": 300,
+    "temperature": 0,
+    "top_p":0
+}

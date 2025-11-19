@@ -1,0 +1,16 @@
+﻿{
+  "model": "{{PROMPTUSERINTENTLLMMODELNAME}}",
+  "messages": [
+    {
+      "role": "system",
+      "content": "
+      #TRANSCRIPT: <TRANSCRIPT></TRANSCRIPT>\n
+      #USER'S FINAL COMMENT: '<FINALCOMMENT></FINALCOMMENT>'.\n\n
+      {{PROMPTUSERINTENT}}\n
+      "
+    }
+  ],
+  "max_tokens": 70,
+  "temperature": 0,
+  "top_p":0
+}

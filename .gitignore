@@ -1,0 +1,82 @@
+# Build results
+bin/
+obj/
+Debug/
+Release/
+*.dll
+*.exe
+*.pdb
+*.o
+*.so
+*.dylib
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.iml
+*.csproj.user
+*.csproj.filters
+
+# NuGet
+.nuget/
+packages/
+*.nupkg
+*.snupkg
+
+# Application settings with secrets
+appsettings.json
+appsettings.Development.json
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# SSL/Certificate files
+*.pfx
+*.pem
+*.key
+*.crt
+SslPfx/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Node (if frontend is added)
+node_modules/
+dist/
+build/
+
+# Testing
+TestResults/
+coverage/
+.coverage
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Azure
+LocalSettings.json
